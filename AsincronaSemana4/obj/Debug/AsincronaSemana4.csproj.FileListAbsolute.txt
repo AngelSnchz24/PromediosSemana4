@@ -1,0 +1,7 @@
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\bin\Debug\AsincronaSemana4.exe.config
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\bin\Debug\AsincronaSemana4.exe
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\bin\Debug\AsincronaSemana4.pdb
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\obj\Debug\AsincronaSemana4.csproj.AssemblyReference.cache
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\obj\Debug\AsincronaSemana4.csproj.CoreCompileInputs.cache
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\obj\Debug\AsincronaSemana4.exe
+C:\Users\JoseA\Desktop\Programación Ciclo III\AsincronaSemana4\AsincronaSemana4\obj\Debug\AsincronaSemana4.pdb
